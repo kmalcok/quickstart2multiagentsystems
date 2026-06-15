@@ -1,0 +1,7 @@
+# LangGraph multi-agent projesi icin gerekli paketler
+# Surumler, ogrenme sirasinda kararli (stable) calismasi icin sabitlenmistir.
+
+langgraph>=0.2.50          # Graph (cizge) tabanli ajan akisi kutuphanesi
+langchain>=0.3.0           # LangChain cekirdek (araclar, mesaj tipleri vb.)
+langchain-openai>=0.2.0    # OpenAI modellerini (gpt-4o-mini vb.) kullanmak icin
+python-dotenv>=1.0.0       # .env dosyasindan API anahtarini okumak icin
